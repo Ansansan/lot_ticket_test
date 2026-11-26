@@ -3,7 +3,7 @@ tg.expand();
 const ASSET_BASE = new URL('.', window.location.href).href;
 
 // --- CONFIGURATION ---
-const API_URL = "https://tel.pythonanywhere.com";
+const API_URL = "https://api.yayavoz.com";
 
 const STANDARD_LOTTERIES = [
     { id: "primera_11", name: "La Primera", time: "11:00 am", icon: "🇩🇴" },
